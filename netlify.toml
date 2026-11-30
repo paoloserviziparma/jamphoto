@@ -6,6 +6,10 @@
 
 # ---------- Redirect 301 dai vecchi indirizzi del sito Wix ----------
 [[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+[[redirects]]
   from = "/headshots"
   to = "/headshot/"
   status = 301
